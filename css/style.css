@@ -1,0 +1,246 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+header {
+  height: 100vh;
+}
+.nav-item  a{
+  color: brown;
+  margin-left: 5px;
+  font-size: 18px;
+}
+.nav-item  a:hover{
+  color:brown !important;
+}
+.nav-item  a:focus{
+   border: 1px solid brown;
+  color: #70340a;
+  border-radius: 10px;
+}
+.modal-footer button{
+  background-color:rgba(116, 25, 25, 1)
+}
+.modal-footer button:hover{
+  background-color: rgb(100, 20, 40);
+}
+.carousel,
+.carousel-inner,
+.carousel-item,
+.carousel-item img {
+  height: 100%;
+}
+.carousel-item img {
+  object-fit: cover;
+}
+
+
+
+
+.caption-box {
+  width: 70%;
+  margin: auto;
+  background-color: rgba(48, 25, 11, 0.7);
+}
+@media (max-width: 991px) {
+  .caption-box {
+    width: 100%;
+  }
+}
+
+
+
+main {
+  width: 100%;
+  height: 100vh;
+}
+.btn_login:hover {
+  background-color: rgba(116, 25, 25, 0.877);
+  color: white;
+}
+.form-control:focus {
+  border-color: #8B4513;
+  box-shadow: 0 0 0 0.25rem rgba(90, 39, 3, 0.25);
+}
+.dropdown-menu {
+  text-transform: uppercase;
+  z-index: 5000;
+}
+.dropdown-menu li a {
+  color: rgba(73, 3, 3, 0.904);
+  ;
+}
+.dropdown-menu li a:hover {
+  background-color: rgba(109, 57, 8, 0.1);
+  border: none
+}
+.navbar {
+  overflow: visible;
+  z-index: 3000;
+}
+.dropdown-menu {
+  z-index: 4000;
+}
+.social-icons {
+  z-index: 5000;
+}
+.btn_main:hover {
+  background-color: rgba(116, 25, 25, 0.877);
+  border: 1px solid rgba(116, 25, 25, 0.877);
+  color: white;
+}
+.modal-footer .btn-secondary:hover {
+  background-color: #a55d29;
+  border-color: #5a2d0c;
+}
+.social-icons {
+  font-size: 28px;
+}
+.social-icons a {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  margin: 5px 0;
+}
+.social-icons a i {
+  color: #8B4513;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.social-icons a:hover {
+  opacity: 0.5;
+}
+/* /////////////////////////////////////////////////////////////// */
+.accordion-button:focus {
+  border-color: #8B4513;
+  box-shadow: none
+}
+.accordion-button::after {
+  filter: invert(30%) sepia(90%) saturate(300%) hue-rotate(350deg);
+}
+/* /////////////////////////////////////////////////////////////// */
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+.special-card {
+  position: relative;
+}
+.special-card::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background-color: rgba(226, 68, 6, 0.5);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 0.25rem;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+  transition: width 0.4s ease, height 0.4s ease;
+}
+.special-card:hover::after {
+  width: 100%;
+  height: 100%;
+  opacity: 0.3;
+}
+/* ////////////////////////////////////////////////////////////// */
+.special_card2 {
+  transition: transform 0.3s ease;
+}
+.special_card2:hover {
+  transform: scale(0.9);
+  cursor: pointer;
+}
+/* ////////////////////////////////////////////////////////////////////// */
+.img-newsa{
+   background-image: url(../images/PPP.jpg);
+}
+.img-newsb{
+   background-image: url(../images/pic2.jpg);
+}
+.img-newsc{
+  background-image: url(../images/PIC.jpg);
+}
+.img-newsd{
+   background-image: url(../images/pictured.jpg);
+}
+.img-news {
+  height: 100%;
+  min-height: 300px;
+  background-size: cover;
+  background-position: center;
+
+   clip-path: polygon(
+  0 0,     
+  100% 0,  
+  100% 100%,
+  10% 100%
+);
+}
+.img-news2{
+  height: 100%;
+  min-height: 300px;
+  background-size: cover;
+  background-position: center;
+
+   clip-path: polygon(
+  0% 0%,     
+  100% 0%,   
+  80% 100%,   
+  0% 100%     
+);
+}
+@media (max-width: 991px) {
+    .img_sec8 {
+        clip-path: none;
+    }
+}
+.sec_8  , .sec_8  .img_sec8 {
+  overflow: hidden;
+}
+.sec_8 .img_sec8  {
+  transition: transform 0.5s ease;
+}
+.sec_8:hover  .img_sec8 {
+  transform: scale(1.1);
+}
+.links a{
+  background-color:  #8B4513;
+}
+.links a:hover{
+  background-color: #ee9454;
+}
+/* /////////////////////////////////////////////////////////////////////// */
+/* section of lenks before footer */
+.card-body img {
+  width: 70px;      
+  height: 70px;     
+  object-fit: contain; 
+  display: block;
+  margin: 0 auto;   
+}
+.card-body a {
+  display: block;
+  text-align: center;
+  margin-top: 7px; 
+}
+.hover-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.hover-card:hover {
+  transform: scale(1.08);
+  box-shadow: 10px 10px 18px 5px rgb(120, 120, 120);
+}
+/* /////////////////////////////////////////////////////////////////////// */
